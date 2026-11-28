@@ -1,0 +1,27 @@
+{
+  "imagePath": "image-targets/coneje_2_luminance.png",
+  "resources": {
+    "originalImage": "coneje_2_original.png",
+    "croppedImage": "coneje_2_cropped.png",
+    "thumbnailImage": "coneje_2_thumbnail.png",
+    "luminanceImage": "coneje_2_luminance.png"
+  },
+  "name": "coneje_2",
+  "type": "PLANAR",
+  "metadata": null,
+  "moveable": false,
+  "physicalWidthInMeters": null,
+  "properties": {
+    "top": 168,
+    "left": 0,
+    "width": 335,
+    "height": 447,
+    "isRotated": false,
+    "originalWidth": 335,
+    "originalHeight": 782
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1795886148862,
+  "updated": 1795886148862
+}

@@ -1,0 +1,190 @@
+{
+  "entrySpaceId": "b508d01e-e8f7-4428-89fb-c96e3c012baa",
+  "objects": {
+    "2370ae6a-5ce6-4ba0-be8a-2defd54eda84": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.24,
+            "demora": 0,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/conejiteeeeeeeeee/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/conejiteeeeeeeeee/lod3.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "2370ae6a-5ce6-4ba0-be8a-2defd54eda84",
+      "material": null,
+      "name": "conejiteeeeeeeeee",
+      "order": 0.4167866105247977,
+      "parentId": "7e917d68-6f3f-49d0-9327-b0ca90df907e",
+      "position": [
+        0,
+        0.04300000000000015,
+        0.7320000000000001
+      ],
+      "rotation": [
+        0.7071067811865476,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "4227b0c2-4ffe-4d46-ba3e-f0f383f7464f": {
+      "camera": {
+        "type": "perspective",
+        "fov": 60,
+        "nearClip": 0.01,
+        "farClip": 1000,
+        "xr": {
+          "xrCameraType": "world",
+          "phone": "AR",
+          "desktop": "disabled",
+          "headset": "disabled",
+          "direction": "back"
+        }
+      },
+      "components": {},
+      "geometry": null,
+      "id": "4227b0c2-4ffe-4d46-ba3e-f0f383f7464f",
+      "material": null,
+      "name": "Cámara",
+      "order": 0.5,
+      "parentId": "b508d01e-e8f7-4428-89fb-c96e3c012baa",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1.146
+      ]
+    },
+    "702e556b-a204-4421-a17b-09f639bd3132": {
+      "components": {},
+      "geometry": null,
+      "id": "702e556b-a204-4421-a17b-09f639bd3132",
+      "light": {
+        "type": "directional",
+        "intensity": 1
+      },
+      "material": null,
+      "name": "Luz direccional",
+      "order": 2.5,
+      "parentId": "b508d01e-e8f7-4428-89fb-c96e3c012baa",
+      "position": [
+        20,
+        50,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "7e917d68-6f3f-49d0-9327-b0ca90df907e": {
+      "components": {},
+      "geometry": null,
+      "id": "7e917d68-6f3f-49d0-9327-b0ca90df907e",
+      "imageTarget": {
+        "name": "coneje_2"
+      },
+      "material": null,
+      "name": "Marcador · coneje_2",
+      "order": 3.5,
+      "parentId": "b508d01e-e8f7-4428-89fb-c96e3c012baa",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "8a679daf-8baa-4b87-92d2-ce1338f0494c": {
+      "components": {},
+      "geometry": null,
+      "id": "8a679daf-8baa-4b87-92d2-ce1338f0494c",
+      "light": {
+        "type": "ambient"
+      },
+      "material": null,
+      "name": "Luz ambiental",
+      "order": 1.5,
+      "parentId": "b508d01e-e8f7-4428-89fb-c96e3c012baa",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "spaces": {
+    "b508d01e-e8f7-4428-89fb-c96e3c012baa": {
+      "activeCamera": "4227b0c2-4ffe-4d46-ba3e-f0f383f7464f",
+      "id": "b508d01e-e8f7-4428-89fb-c96e3c012baa",
+      "name": "Espacio principal"
+    }
+  }
+}
